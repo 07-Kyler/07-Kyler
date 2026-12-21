@@ -1,5 +1,9 @@
 # Hi, I'm Kyler 👋
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=CS%20student%2C%20learning%20in%20public%3BData%20Structures%20%26%20Computer%20Organization%3BExploring%20AI%20tools%20and%20agents" alt="Typing SVG" />
+</p>
+
 计算机科学与技术专业在读，正在把基础打牢，也在探索 AI 工具能为学习和生活做些什么。
 
 ## 正在做的事
@@ -26,6 +30,10 @@
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=07-Kyler&layout=compact&hide_border=true)
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/07-Kyler/07-Kyler/output/github-snake.svg" alt="Contribution Snake" />
+</p>
+
 ---
 
-*Turn Your Gaze Inward.*
+*不急着证明什么，先把基础打牢，把项目做出来。*
