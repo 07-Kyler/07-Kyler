@@ -17,6 +17,8 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+            env:
+              GITHUB_TOKEN: ${{ secrets.GH_PAT }}
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
